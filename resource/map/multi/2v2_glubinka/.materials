@@ -1,0 +1,164 @@
+{materials
+	{"mtl0"
+		{layer bump
+			{diffuse "/texture/land/goh_aut/grass_aut"}
+			{bump "/texture/land/goh_aut/grass_aut_nm"}
+			{specular "/texture/land/goh_aut/grass_aut_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_autlate/clay_09"}
+			{bump "/texture/land/goh_autlate/clay_09_nm"}
+			{specular "/texture/land/goh_autlate/clay_09_sp"}
+		}
+	}
+	{"mtl1"
+		{layer bump
+			{diffuse "/texture/land/goh_aut/grass_aut"}
+			{bump "/texture/land/goh_aut/grass_aut_nm"}
+			{specular "/texture/land/goh_aut/grass_aut_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_autlate/light_dirt"}
+			{bump "/texture/land/goh_autlate/light_dirt_nm"}
+			{specular "/texture/land/goh_autlate/light_dirt_sp"}
+		}
+	}
+	{"mtl2"
+		{layer bump
+			{diffuse "/texture/land/goh_aut/grass_aut"}
+			{bump "/texture/land/goh_aut/grass_aut_nm"}
+			{specular "/texture/land/goh_aut/grass_aut_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_autlate/clay_09"}
+			{bump "/texture/land/goh_autlate/clay_09_nm"}
+			{specular "/texture/land/goh_autlate/clay_09_sp"}
+		}
+	}
+	{"mtl3"
+		{layer bump
+			{diffuse "/texture/land/goh_aut/grass_aut"}
+			{bump "/texture/land/goh_aut/grass_aut_nm"}
+			{specular "/texture/land/goh_aut/grass_aut_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_aut/field_aut"}
+			{bump "/texture/land/goh_aut/field_aut_nm"}
+			{specular "/texture/land/goh_aut/field_aut_sp"}
+			{height "/texture/land/goh_aut/field_aut_hm"}
+			{parallax_scale 5}
+		}
+	}
+	{"mtl4"
+		{layer bump
+			{diffuse "/texture/land/goh_aut/grass_aut"}
+			{bump "/texture/land/goh_aut/grass_aut_nm"}
+			{specular "/texture/land/goh_aut/grass_aut_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_aut/grass_dirty_aut"}
+			{bump "/texture/land/goh_aut/grass_dirty_aut_nm"}
+			{specular "/texture/land/goh_aut/grass_dirty_aut_sp"}
+		}
+	}
+	{"mtl5"
+		{layer bump
+			{diffuse "/texture/land/goh_aut/grass_aut"}
+			{bump "/texture/land/goh_aut/grass_aut_nm"}
+			{specular "/texture/land/goh_aut/grass_aut_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_autlate/clay_09"}
+			{bump "/texture/land/goh_autlate/clay_09_nm"}
+			{specular "/texture/land/goh_autlate/clay_09_sp"}
+		}
+	}
+	{"mtl6"
+		{layer bump
+			{diffuse "/texture/land/goh_aut/grass_aut"}
+			{bump "/texture/land/goh_aut/grass_aut_nm"}
+			{specular "/texture/land/goh_aut/grass_aut_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_aut/field_aut"}
+			{bump "/texture/land/goh_aut/field_aut_nm"}
+			{specular "/texture/land/goh_aut/field_aut_sp"}
+			{height "/texture/land/goh_aut/field_aut_hm"}
+			{parallax_scale 5}
+		}
+	}
+	{"mtl7"
+		{layer bump
+			{diffuse "/texture/land/goh_aut/grass_aut"}
+			{bump "/texture/land/goh_aut/grass_aut_nm"}
+			{specular "/texture/land/goh_aut/grass_aut_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_aut/field_aut"}
+			{bump "/texture/land/goh_aut/field_aut_nm"}
+			{specular "/texture/land/goh_aut/field_aut_sp"}
+			{height "/texture/land/goh_aut/field_aut_hm"}
+			{parallax_scale 5}
+		}
+	}
+	{"mtl8"
+		{layer bump
+			{diffuse "/texture/land/goh_aut/grass_aut"}
+			{bump "/texture/land/goh_aut/grass_aut_nm"}
+			{specular "/texture/land/goh_aut/grass_aut_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_aut/grass_aut_var"}
+			{bump "/texture/land/goh_aut/grass_aut_var_nm"}
+			{specular "/texture/land/goh_aut/grass_aut_var_sp"}
+		}
+	}
+	{"mtl9"
+		{layer bump
+			{diffuse "/texture/land/goh_aut/grass_aut"}
+			{bump "/texture/land/goh_aut/grass_aut_nm"}
+			{specular "/texture/land/goh_aut/grass_aut_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_autlate/light_dirt"}
+			{bump "/texture/land/goh_autlate/light_dirt_nm"}
+			{specular "/texture/land/goh_autlate/light_dirt_sp"}
+		}
+	}
+	{"mtl10"
+		{layer bump
+			{diffuse "/texture/land/goh_aut/grass_aut"}
+			{bump "/texture/land/goh_aut/grass_aut_nm"}
+			{specular "/texture/land/goh_aut/grass_aut_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_autlate/grass_road"}
+			{bump "/texture/land/goh_autlate/grass_road_nm"}
+			{specular "/texture/land/goh_autlate/grass_road_sp"}
+		}
+	}
+	{"mtl11"
+		{layer bump
+			{diffuse "/texture/land/goh_aut/grass_aut"}
+			{bump "/texture/land/goh_aut/grass_aut_nm"}
+			{specular "/texture/land/goh_aut/grass_aut_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_aut/grass_dirty_aut"}
+			{bump "/texture/land/goh_aut/grass_dirty_aut_nm"}
+			{specular "/texture/land/goh_aut/grass_dirty_aut_sp"}
+		}
+	}
+	{"mtl12"
+		{layer bump
+			{diffuse "/texture/land/goh_aut/grass_aut"}
+			{bump "/texture/land/goh_aut/grass_aut_nm"}
+			{specular "/texture/land/goh_aut/grass_aut_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_autlate/clay_09"}
+			{bump "/texture/land/goh_autlate/clay_09_nm"}
+			{specular "/texture/land/goh_autlate/clay_09_sp"}
+		}
+	}
+}

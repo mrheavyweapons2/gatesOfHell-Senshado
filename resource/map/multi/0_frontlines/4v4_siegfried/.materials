@@ -1,0 +1,124 @@
+{materials
+	{"mtl0"
+		{layer bump
+			{diffuse "/texture/land/goh_autumn/aut_grass2"}
+			{bump "/texture/land/goh_autumn/aut_grass2_nm"}
+			{specular "/texture/land/goh_autumn/aut_grass2_sp"}
+			{height "/texture/land/goh_autumn/aut_grass2_hm"}
+			{parallax_scale 1}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_autumn/gravel_aut"}
+			{bump "/texture/land/goh_autumn/gravel_aut_nm"}
+			{specular "/texture/land/goh_autumn/gravel_aut_sp"}
+			{height "/texture/land/goh_autumn/gravel_aut_hm"}
+			{parallax_scale 1}
+		}
+	}
+	{"mtl1"
+		{layer bump
+			{diffuse "/texture/land/goh_autumn/aut_grass2"}
+			{bump "/texture/land/goh_autumn/aut_grass2_nm"}
+			{specular "/texture/land/goh_autumn/aut_grass2_sp"}
+			{height "/texture/land/goh_autumn/aut_grass2_hm"}
+			{parallax_scale 1}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_autumn/forest_floor_aut2"}
+			{bump "/texture/land/goh_autumn/forest_floor_aut2_nm"}
+			{specular "/texture/land/goh_autumn/forest_floor_aut2_sp"}
+			{height "/texture/land/goh_autumn/forest_floor_aut2_hm"}
+			{parallax_scale 1}
+		}
+	}
+	{"mtl2"
+		{layer bump
+			{diffuse "/texture/land/goh_autumn/aut_grass2"}
+			{bump "/texture/land/goh_autumn/aut_grass2_nm"}
+			{specular "/texture/land/goh_autumn/aut_grass2_sp"}
+			{height "/texture/land/goh_autumn/aut_grass2_hm"}
+			{parallax_scale 1}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_autumn/dirt_aut_mud"}
+			{bump "/texture/land/goh_autumn/dirt_aut_mud_nm"}
+			{specular "/texture/land/goh_autumn/dirt_aut_mud_sp"}
+			{height "/texture/land/goh_autumn/dirt_aut_mud_hm"}
+			{parallax_scale 1}
+		}
+	}
+	{"mtl3"
+		{layer bump
+			{diffuse "/texture/land/goh_autumn/aut_grass2"}
+			{bump "/texture/land/goh_autumn/aut_grass2_nm"}
+			{specular "/texture/land/goh_autumn/aut_grass2_sp"}
+			{height "/texture/land/goh_autumn/aut_grass2_hm"}
+			{parallax_scale 1}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_summer/euro/euro_field3"}
+			{bump "/texture/land/goh_summer/euro/euro_field3_nm"}
+			{specular "/texture/land/goh_summer/euro/euro_field3_sp"}
+		}
+	}
+	{"mtl4"
+		{layer bump
+			{diffuse "/texture/land/goh_autumn/aut_grass2"}
+			{bump "/texture/land/goh_autumn/aut_grass2_nm"}
+			{specular "/texture/land/goh_autumn/aut_grass2_sp"}
+			{height "/texture/land/goh_autumn/aut_grass2_hm"}
+			{parallax_scale 1}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_summer/euro/euro_field3a"}
+			{bump "/texture/land/goh_summer/euro/euro_field3a_nm"}
+			{specular "/texture/land/goh_summer/euro/euro_field3a_sp"}
+		}
+	}
+	{"mtl5"
+		{layer bump
+			{diffuse "/texture/land/goh_autumn/aut_grass2"}
+			{bump "/texture/land/goh_autumn/aut_grass2_nm"}
+			{specular "/texture/land/goh_autumn/aut_grass2_sp"}
+			{height "/texture/land/goh_autumn/aut_grass2_hm"}
+			{parallax_scale 1}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_summer/euro/euro_field4"}
+			{bump "/texture/land/goh_summer/euro/euro_field4_nm"}
+			{specular "/texture/land/goh_summer/euro/euro_field4_sp"}
+			{height "/texture/land/goh_summer/euro/euro_field4_hm"}
+			{parallax_scale 1}
+		}
+	}
+	{"mtl6"
+		{layer bump
+			{diffuse "/texture/land/goh_autumn/dirt_aut2"}
+			{bump "/texture/land/goh_autumn/dirt_aut2_nm"}
+			{specular "/texture/land/goh_autumn/dirt_aut2_sp"}
+			{height "/texture/land/goh_autumn/dirt_aut2_hm"}
+			{parallax_scale 1}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_summer/euro/euro_field4"}
+			{bump "/texture/land/goh_summer/euro/euro_field4_nm"}
+			{specular "/texture/land/goh_summer/euro/euro_field4_sp"}
+			{height "/texture/land/goh_summer/euro/euro_field4_hm"}
+			{parallax_scale 1}
+		}
+	}
+	{"mtl7"
+		{layer bump
+			{diffuse "/texture/land/goh_autumn/dirt_aut2"}
+			{bump "/texture/land/goh_autumn/dirt_aut2_nm"}
+			{specular "/texture/land/goh_autumn/dirt_aut2_sp"}
+			{height "/texture/land/goh_autumn/dirt_aut2_hm"}
+			{parallax_scale 1}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_summer/euro/euro_field3"}
+			{bump "/texture/land/goh_summer/euro/euro_field3_nm"}
+			{specular "/texture/land/goh_summer/euro/euro_field3_sp"}
+		}
+	}
+}

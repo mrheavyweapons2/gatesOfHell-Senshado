@@ -1,0 +1,26 @@
+{materials
+	{"mtl0"
+		{layer bump
+			{diffuse "/texture/land/goh_winter/snow_light_1"}
+			{bump "/texture/land/goh_winter/snow_light_1_nm"}
+			{specular "/texture/land/goh_winter/snow_light_1_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_winter/snow_muddy2"}
+			{bump "/texture/land/goh_winter/snow_muddy2_nm"}
+			{specular "/texture/land/goh_winter/snow_muddy2_sp"}
+		}
+	}
+	{"mtl1"
+		{layer bump
+			{diffuse "/texture/land/goh_winter/snow_light_1"}
+			{bump "/texture/land/goh_winter/snow_light_1_nm"}
+			{specular "/texture/land/goh_winter/snow_light_1_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_spring/soil_snowy"}
+			{bump "/texture/land/goh_spring/soil_snowy_nm"}
+			{specular "/texture/land/goh_spring/soil_snowy_sp"}
+		}
+	}
+}

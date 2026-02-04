@@ -1,0 +1,392 @@
+;SDL
+
+;////////////////// INSTRUCTIONS //////////////////
+;Buttons go as follows, displayed in-game in this order:
+
+; inf1       - infantry squads
+; inf2       - infantry single units
+; empl       - Emplacements, AA, AT, Mortars, Howitzers
+; vehicles   - vehicles, armoured cars, supplies
+; tanks      - main battle tanks, TDs, SPGs
+; doctrine   - specific doctrine setups
+
+; TEMP: Note all levels have been brought down to 1 to remove unit locks.
+; Squads currently have an MP cost of 0 - their cost is currently calculated as the sum of their soldiers cost, see inf_ger.set
+; Check ../settings.set for syntax instructions!!
+; unit limits per game are not defined here but in gamemode presets
+
+;user defined set tags that should be featured on units:
+;all artillery heavyart cannon mediumcan heavycan light medium heavy infantry supply
+;these tags allow player to disable certain sets for custom setups like "no heavy artillery" 
+;//////////////////////////////////////////////////
+
+
+;_________________________________________________
+;|            Doctrine                            |
+;|________________________________________________|
+
+
+;===================================
+;        ALL-ROUND DOCTRINE        
+;===================================
+
+
+; ======Tier1======
+
+; // Volksgrenadier detachment on schwimmwagen
+{"doctrine_squad_volksgrenadieredetach(ger)"
+	("squad_vehicle3_doctrine" side(ger) period(late) vehicle(schwimmwagen) crew1(volksg_rifle_grenadier2:2) crew2(volksg_at:1) crew3(volksg_at2:1))
+	("doctrine_t1" cool(120) d(late_ger_allround) cost(5))
+	{tags "limit10"}
+}
+
+;_________________________________________________
+;|    LATE Main Battle Tanks and SPGs             |
+;|________________________________________________|
+
+
+;LIGHT
+
+;// Doctrine Units
+{"panzer1f"
+	("vehicle2" period(late) cd(0) ci(60) t(light) side(ger) crew1(tankman:1) crew2(tank_commander:1) g(light1) b(inf1) cw(4) cp(14)
+	cost(300)) ;// +20 for crew
+}
+{"panzer2l"
+	("vehicle2" period(late) cd(0) ci(60) t(light) side(ger) crew1(tankman_scout:3) crew2(tank_commander_scout:1) g(light2) b(inf1) cw(4) cp(14)
+	cost(300)) ;// +30 for crew
+}
+
+;MEDIUM
+{"panzer3m"
+	("vehicle2" period(late) cd(360) ci(60) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium1) b(inf2) cw(6) cp(20)
+	cost(390)) ;// +35 for crew
+}
+{"panzer3n"
+	("vehicle2" period(late) cd(480) ci(60) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium2) b(inf2) cw(6) cp(20)
+	cost(450)) ;// +35 for crew
+}
+{"panzer4g"
+	("vehicle2" period(late) cd(660) ci(60) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium3) b(inf2) cw(6) cp(24)
+	cost(560)) ;// +35 for crew
+}
+{"panzer4h"
+	("vehicle2" period(late) cd(720) ci(60) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium4) b(inf2) cw(6) cp(24)
+	cost(580)) ;// +35 for crew
+}
+
+;// Doctrine Units
+
+
+{"panzer4j"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium5) b(inf2) cw(6) cp(24)
+	cost(570)) ;// +35 for crew
+}
+
+;HEAVY
+{"panzer5a"
+	("vehicle2" period(late) cd(1380) ci(60) t(heavy) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(heavy1) b(tanks) cw(6) cp(30)
+	cost(1200)) ;// +35 for crew
+}
+{"tiger1e"
+	("vehicle2" period(late) cd(1380) ci(60) t(heavy) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(heavy2) b(tanks) cw(8) cp(30)
+	cost(1280)) ;// +35 for crew
+}
+
+;// Doctrine Units
+{"panzer5d"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(heavy1) b(tanks) cw(6) cp(30)
+	cost(1150)) ;// +35 for crew
+}
+{"panzer5g"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(heavy1) b(tanks) cw(6) cp(30)
+	cost(1200)) ;// +35 for crew
+}
+{"tiger1hunt"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(ger) crew1(tankman:4) crew2(tank_commander_ace:1) g(heavy2) b(tanks) cw(8) cp(30)
+	cost(1330)) ;// +35 for crew
+}
+{"tiger2p"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(heavy3) b(tanks) cw(8) cp(40)
+	cost(1700)) ;// +35 for crew
+}
+{"tiger2h"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(heavy3) b(tanks) cw(8) cp(40)
+	cost(1750)) ;// +35 for crew
+}
+
+
+;SPG
+
+{"hetzer"
+	("vehicle2" period(late) cd(660) ci(60) t(medium) side(ger) crew1(tankman_pzjag:3) crew2(tank_commander_pzjag:1) g(spg2) b(empl) cw(4) cp(20)
+	cost(550)) ;// +25 for crew
+}
+{"stug3g_late"
+	("vehicle2" period(late) cd(720) ci(60) t(medium) side(ger) crew1(tankman_stug:3) crew2(tank_commander_stug:1) g(spg3) b(empl) cw(6) cp(24)
+	cost(570)) ;// +25 for crew
+}
+{"panzer4_70_v"
+	("vehicle2" period(late) cd(1140) ci(60) t(medium) side(ger) crew1(tankman_pzjag:3) crew2(tank_commander_pzjag:1) g(spg2) b(empl) cw(6) cp(30)
+	cost(930)) ;// +25 for crew
+
+}
+{"stuh42"
+	("vehicle2" period(late) cd(720) ci(180) t(medium) side(ger) crew1(tankman_stug:3) crew2(tank_commander_stug:1) g(spg4) b(empl) cw(6) cp(24)
+	cost(630)) ;// +25 for crew
+}
+
+;// Doctrine Units
+
+{"stug3g"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(ger) crew1(tankman_stug:3) crew2(tank_commander_stug:1) g(spg2) b(empl) cw(6) cp(24)
+	cost(570)) ;// +30 for crew
+}
+{"jagdpanzer4_l48_early"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(ger) crew1(tankman_pzjag:3) crew2(tank_commander_pzjag:1) g(spg2) b(empl) cw(6) cp(24)
+	cost(580)) ;// +30 for crew
+}
+{"jagdpanzer4_l48"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(ger) crew1(tankman_pzjag:3) crew2(tank_commander_pzjag:1) g(spg2) b(empl) cw(6) cp(24)
+	cost(780)) ;// +30 for crew
+}
+
+{"ferdinand"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(ger) crew1(tankman_pzjag:5) crew2(tank_commander_pzjag:1) g(spg4) b(empl) cw(8) cp(40)
+	cost(1500)) ;// +40 for crew
+}
+{"jagdpanther"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(ger) crew1(tankman_pzjag:4) crew2(tank_commander_pzjag:1) g(spg5) b(empl) cw(6) cp(34)
+	cost(1400)) ;// +35 for crew
+}
+{"jagdtiger"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(ger) crew1(tankman_pzjag:5) crew2(tank_commander_pzjag:1) g(spg5) b(empl) cw(6) cp(40)
+	cost(1750)) ;// +35 for crew
+}
+{"sturmpanzer4"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(ger) crew1(tankman_stug:4) crew2(tank_commander_stug:1) g(spg6) b(empl) cw(6) cp(34)
+	cost(1050)) ;// +35 for crew
+}
+{"sturmtiger"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(spg7) b(empl) cw(8) cp(40)
+	cost(1700)) ;// +35 for crew
+}
+
+;_________________________________________________
+;|       MID Main Battle Tanks and SPGs           |
+;|________________________________________________|
+
+
+;LIGHT
+{"panzer1b"
+	("vehicle2" period(late) cd(60) ci(60) t(light) side(ger) crew1(tankman:1) crew2(tank_commander:1) g(light0) b(inf1) cw(4) cp(8)
+	cost(115))
+}
+{"panzer2c"
+	("vehicle2" period(late) cd(90) ci(60) t(light) side(ger) crew1(tankman:2) crew2(tank_commander:1) g(light2) b(inf1) cw(4) cp(12)
+	cost(220))
+}
+{"panzer2f"
+	("vehicle2" period(late) cd(240) ci(60) t(light) side(ger) crew1(tankman:2) crew2(tank_commander:1) g(light2) b(inf1) cw(4) cp(12)
+	cost(265))
+}
+{"pz38t_f"
+	("vehicle2" period(late) cd(240) ci(60) t(light) side(ger) crew1(tankman:3) crew2(tank_commander:1) g(light5) b(inf1) cw(4) cp(12)
+	cost(285))
+}
+
+;// Doctrine Units
+{"panzer731r"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(ger) crew1(tankman:1) crew2(tank_commander:1) g(light0) b(inf1) cw(4) cp(4)
+	cost(90))
+}
+{"panzer742r"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(ger) crew1(tankman:2) crew2(tank_commander:1) g(light2) b(inf1) cw(4) cp(12)
+	cost(260))
+}
+{"pz35t"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(ger) crew1(tankman:3) crew2(tank_commander:1) g(light2) b(inf1) cw(4) cp(12)
+	cost(240))
+}
+{"pz38t_a"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(ger) crew1(tankman:3) crew2(tank_commander:1) g(light6) b(inf1) cw(4) cp(12)
+	cost(250))
+}
+{"pz38t_g"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(ger) crew1(tankman:3) crew2(tank_commander:1) g(light2) b(inf1) cw(4) cp(12)
+	cost(285))
+}
+
+;MEDIUM
+{"panzer3j"
+	("vehicle2" period(late) cd(480) ci(60) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium1) b(inf2) cw(6) cp(15)
+	cost(350))
+}
+{"panzer3j1"
+	("vehicle2" period(late) cd(540) ci(60) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium2) b(inf2) cw(6) cp(15)
+	cost(390))
+}
+{"panzer4f1"
+	("vehicle2" period(late) cd(600) ci(60) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium3) b(inf2) cw(6) cp(15)
+	cost(440))
+}
+{"panzer4f2"
+	("vehicle2" period(late) cd(720) ci(60) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium4) b(inf2) cw(6) cp(15)
+	cost(540))
+}
+
+;// Doctrine Units
+{"panzer3e"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium0) b(inf2) cw(6) cp(10)
+	cost(310))
+}
+{"panzer3f"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium2) b(inf2) cw(6) cp(10)
+	cost(340))
+}
+{"panzer3l"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium2) b(inf2) cw(6) cp(15)
+	cost(400))
+}
+{"panzer4d"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium5) b(inf2) cw(6) cp(15)
+	cost(370))
+}
+{"panzer4g"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium7) b(inf2) cw(6) cp(20)
+	cost(560))
+}
+
+;HEAVY
+
+;// Doctrine Units
+{"pz756r"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(heavy3) b(tanks) cw(8) cp(40)
+	cost(850))
+}
+{"tiger1h"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(heavy2) b(tanks) cw(8) cp(40)
+	cost(1250))
+}
+{"panzer5d"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(heavy2) b(tanks) cw(8) cp(40)
+	cost(1250))
+}
+
+;SPG
+{"stug3b"
+	("vehicle2" period(late) cd(420) ci(60) t(medium) side(ger) crew1(tankman_stug:3) crew2(tank_commander:1) g(spg1) b(empl) cw(6) cp(16)
+	cost(370))
+}
+
+;// Doctrine Units
+{"stug3f"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(ger) crew1(tankman_stug:3) crew2(tank_commander:1) g(spg3) b(empl) cw(6) cp(24)
+	cost(540))
+}
+{"bison"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(ger) crew1(tankman:3) crew2(tank_commander:1) g(spg4) b(empl) cw(4) cp(16)
+	cost(870))
+}
+{"sig33b"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(ger) crew1(tankman_stug:4) crew2(tank_commander_stug:1) g(spg4) b(empl) cw(6) cp(30)
+	cost(980))
+}
+
+;_________________________________________________
+;|       EARLY Main Battle Tanks and SPGs         |
+;|________________________________________________|
+
+
+;LIGHT TANK
+{"panzer1b"
+	("vehicle2" period(late) cd(60) ci(60) t(light) side(ger) crew1(tankman:1) crew2(tank_commander:1) g(light1) b(inf1) cw(4) cp(8)
+	cost(115))
+}
+{"panzer2c"
+	("vehicle2" period(late) cd(90) ci(60) t(light) side(ger) crew1(tankman:2) crew2(tank_commander:1) g(light2) b(inf1) cw(4) cp(12)
+	cost(220))
+}
+{"panzer2f"
+	("vehicle2" period(late) cd(300) ci(60) t(light) side(ger) crew1(tankman:2) crew2(tank_commander:1) g(light3) b(inf1) cw(4) cp(12)
+	cost(265))
+}
+{"pz35t"
+	("vehicle2" period(late) cd(90) ci(60) t(light) side(ger) crew1(tankman:3) crew2(tank_commander:1) g(light4) b(inf1) cw(4) cp(12)
+	cost(240))
+}
+{"pz38t_a"
+	("vehicle2" period(late) cd(180) ci(60) t(light) side(ger) crew1(tankman:3) crew2(tank_commander:1) g(light5) b(inf1) cw(4) cp(12)
+	cost(250))
+}
+
+;// Doctrine Units
+{"pz38t_f"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(ger) crew1(tankman:3) crew2(tank_commander:1) g(light6) b(inf1) cw(4) cp(12)
+	cost(330))
+}
+{"pz38h_735"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(ger) crew1(tankman:1) crew2(tank_commander:1) g(light6) b(inf1) cw(4) cp(12)
+	cost(330))
+}
+
+;MEDIUM TANK
+{"panzer3e"
+	("vehicle2" period(late) cd(480) ci(60) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium1) b(inf2) cw(6) cp(15)
+	cost(310))
+}
+{"panzer3f"
+	("vehicle2" period(late) cd(600) ci(60) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium2) b(inf2) cw(6) cp(15)
+	cost(340))
+}
+{"panzer4b"
+	("vehicle2" period(late) cd(600) ci(60) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium4) b(inf2) cw(6) cp(15)
+	cost(340))
+}
+{"panzer4d"
+	("vehicle2" period(late) cd(720) ci(60) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium4) b(inf2) cw(6) cp(15)
+	cost(370))
+}
+
+;// Doctrine Units
+{"panzer3h"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium3) b(inf2) cw(6) cp(15)
+	cost(360))
+}
+{"panzer35s"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(ger) crew1(tankman:2) crew2(tank_commander:1) g(medium5) b(inf2) cw(6) cp(15)
+	cost(350))
+}
+{"panzer4f1"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(ger) crew1(tankman:4) crew2(tank_commander:1) g(medium4) b(inf2) cw(6) cp(15)
+	cost(440))
+}
+
+
+;HEAVY TANK
+;// Doctrine Units
+{"panzerb2"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(ger) crew1(tankman:3) crew2(tank_commander:1) g(heavy1) b(tanks) cw(8) cp(20)
+	cost(550))
+}
+
+;SPG
+{"panzerjager1"
+	("vehicle2" period(late) cd(540) ci(60) t(light) side(ger) crew1(tankman:2) crew2(tank_commander:1) g(spg1) b(empl) cw(4) cp(12)
+	cost(280))
+}
+{"stug3a"
+	("vehicle2" period(late) cd(840) ci(60) t(medium) side(ger) crew1(tankman_stug:3) crew2(tank_commander:1) g(spg2) b(empl) cw(6) cp(16)
+	cost(420))
+}
+
+;// Doctrine Units
+{"stug3b"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(ger) crew1(tankman_stug:3) crew2(tank_commander:1) g(spg2) b(empl) cw(6) cp(16)
+	cost(440))
+}
+{"bison"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(ger) crew1(tankman:3) crew2(tank_commander:1) g(spg3) b(empl) cw(4) cp(16)
+	cost(870))
+}
+

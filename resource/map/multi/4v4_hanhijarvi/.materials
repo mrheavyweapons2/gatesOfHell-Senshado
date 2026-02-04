@@ -1,0 +1,82 @@
+{materials
+	{"mtl0"
+		{layer bump
+			{diffuse "/texture/land/goh_summer/finland/grass_finland"}
+			{bump "/texture/land/goh_summer/finland/grass_finland_nm"}
+			{specular "/texture/land/goh_summer/finland/grass_finland_sp"}
+			{height "/texture/land/goh_summer/finland/grass_finland_hm"}
+			{parallax_scale 1}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_summer/finland/mud_cracked_b"}
+			{bump "/texture/land/goh_summer/finland/mud_cracked_b_nm"}
+			{specular "/texture/land/goh_summer/finland/mud_cracked_b_sp"}
+			{height "/texture/land/goh_summer/finland/mud_cracked_b_hm"}
+			{parallax_scale 2}
+		}
+	}
+	{"mtl1"
+		{layer bump
+			{diffuse "/texture/land/goh_summer/finland/forest_roots_wet"}
+			{bump "/texture/land/goh_summer/finland/forest_roots_wet_nm"}
+			{specular "/texture/land/goh_summer/finland/forest_roots_wet_sp"}
+			{height "/texture/land/goh_summer/finland/forest_roots_wet_hm"}
+			{parallax_scale 3}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_summer/finland/mossy_ground"}
+			{bump "/texture/land/goh_summer/finland/mossy_ground_nm"}
+			{specular "/texture/land/goh_summer/finland/mossy_ground_sp"}
+			{height "/texture/land/goh_summer/finland/mossy_ground_hm"}
+			{parallax_scale 3}
+		}
+	}
+	{"mtl2"
+		{layer bump
+			{diffuse "/texture/land/goh_summer/finland/grass_finland"}
+			{bump "/texture/land/goh_summer/finland/grass_finland_nm"}
+			{specular "/texture/land/goh_summer/finland/grass_finland_sp"}
+			{height "/texture/land/goh_summer/finland/grass_finland_hm"}
+			{parallax_scale 1}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_summer/finland/dry_mud_02"}
+			{bump "/texture/land/goh_summer/finland/dry_mud_02_nm"}
+			{specular "/texture/land/goh_summer/finland/dry_mud_02_sp"}
+			{height "/texture/land/goh_summer/finland/dry_mud_02_hm"}
+			{parallax_scale 1}
+		}
+	}
+	{"mtl3"
+		{layer bump
+			{diffuse "/texture/land/goh_summer/finland/grass_finland"}
+			{bump "/texture/land/goh_summer/finland/grass_finland_nm"}
+			{specular "/texture/land/goh_summer/finland/grass_finland_sp"}
+			{height "/texture/land/goh_summer/finland/grass_finland_hm"}
+			{parallax_scale 1}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_summer/finland/dirt_finland"}
+			{bump "/texture/land/goh_summer/finland/dirt_finland_nm"}
+			{specular "/texture/land/goh_summer/finland/dirt_finland_sp"}
+			{height "/texture/land/goh_summer/finland/dirt_finland_hm"}
+			{parallax_scale 1}
+		}
+	}
+	{"mtl4"
+		{layer bump
+			{diffuse "/texture/land/goh_summer/finland/grass_finland"}
+			{bump "/texture/land/goh_summer/finland/grass_finland_nm"}
+			{specular "/texture/land/goh_summer/finland/grass_finland_sp"}
+			{height "/texture/land/goh_summer/finland/grass_finland_hm"}
+			{parallax_scale 1}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_summer/finland/mossy_ground"}
+			{bump "/texture/land/goh_summer/finland/mossy_ground_nm"}
+			{specular "/texture/land/goh_summer/finland/mossy_ground_sp"}
+			{height "/texture/land/goh_summer/finland/mossy_ground_hm"}
+			{parallax_scale 3}
+		}
+	}
+}

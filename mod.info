@@ -1,0 +1,19 @@
+; This is a template mod descriptor file
+; See README.txt for details
+; Comments start with ';'
+{mod
+	; name of your mod
+	{name "Sensha-do"}
+	
+	; mod tags
+	;{tags "list of tags"}
+
+	; description of your mod
+	{desc "Panzer Vor!"}
+
+	; oldest game version your mod is still compatible with (when in doubt, enter the latest version you tested)
+	{minGameVersion "any"}
+	; latest game version your mod has been tested on and is compatible with (you can omit this number to make the mod work on future versions if you are sure updates to the vanilla game will not break it)
+	{maxGameVersion "any"}
+	
+}

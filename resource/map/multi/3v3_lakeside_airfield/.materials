@@ -1,0 +1,50 @@
+{materials
+	{"mtl0"
+		{layer bump
+			{diffuse "/texture/land/goh_summer/rus/grass_green_transition"}
+			{bump "/texture/land/goh_summer/rus/grass_green_transition_nm"}
+			{specular "/texture/land/goh_summer/rus/grass_green_transition_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_autlate/clay_autlate"}
+			{bump "/texture/land/goh_autlate/clay_autlate_nm"}
+			{specular "/texture/land/goh_autlate/clay_autlate_sp"}
+		}
+	}
+	{"mtl1"
+		{layer bump
+			{diffuse "/texture/land/goh_summer/rus/grass_green_transition"}
+			{bump "/texture/land/goh_summer/rus/grass_green_transition_nm"}
+			{specular "/texture/land/goh_summer/rus/grass_green_transition_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_autlate/clay_09"}
+			{bump "/texture/land/goh_autlate/clay_09_nm"}
+			{specular "/texture/land/goh_autlate/clay_09_sp"}
+		}
+	}
+	{"mtl2"
+		{layer bump
+			{diffuse "/texture/land/goh_summer/rus/grass_green_transition"}
+			{bump "/texture/land/goh_summer/rus/grass_green_transition_nm"}
+			{specular "/texture/land/goh_summer/rus/grass_green_transition_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_summer/rus/clay1"}
+			{bump "/texture/land/goh_summer/rus/clay1_nm"}
+			{specular "/texture/land/goh_summer/rus/clay1_sp"}
+		}
+	}
+	{"mtl3"
+		{layer bump
+			{diffuse "/texture/land/goh_summer/rus/grass_green_transition"}
+			{bump "/texture/land/goh_summer/rus/grass_green_transition_nm"}
+			{specular "/texture/land/goh_summer/rus/grass_green_transition_sp"}
+		}
+		{layer bump
+			{diffuse "/texture/land/goh_summer/rus/grass_green_dead"}
+			{bump "/texture/land/goh_summer/rus/grass_green_dead_nm"}
+			{specular "/texture/land/goh_summer/rus/grass_green_dead_sp"}
+		}
+	}
+}

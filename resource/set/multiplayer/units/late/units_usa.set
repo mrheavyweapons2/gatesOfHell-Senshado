@@ -1,0 +1,219 @@
+;SDL
+
+;////////////////// INSTRUCTIONS //////////////////
+;Buttons go as follows, displayed in-game in this order:
+
+; inf1       - infantry squads
+; inf2       - infantry single units
+; empl       - Emplacements, AA, AT, Mortars, Howitzers
+; vehicles   - vehicles, armoured cars, supplies
+; tanks      - main battle tanks, TDs, SPGs
+; doctrine   - specific doctrine setups
+
+; TEMP: Note all levels have been brought down to 1 to remove unit locks.
+; Squads currently have an MP cost of 0 - their cost is currently calculated as the sum of their soldiers cost, see inf_ger.set
+; Check ../settings.set for syntax instructions!!
+; unit limits per game are not defined here but in gamemode presets
+
+;user defined set tags that should be featured on units:
+;all artillery heavyart cannon mediumcan heavycan light medium heavy infantry supply
+;these tags allow player to disable certain sets for custom setups like "no heavy artillery" 
+;//////////////////////////////////////////////////
+
+
+;_________________________________________________
+;|            Doctrine                            |
+;|________________________________________________|
+
+
+;===================================
+;        OFFENSIVE DOCTRINE
+;===================================
+
+
+; ======Tier1======
+
+; // M3A1 Command vehicle
+{"doctrine_m3a1_commander_late"
+	("squad_vehicle3_doctrine" side(usa) period(late) vehicle(m3a1_commander) crew1(driver:1) crew2(ar_rifle:1) crew3(vehicle_com:1))
+	("doctrine_t1" cool(120) d(late_usa_offensive) cost(5))
+	{tags "limit4"}
+}
+
+;_________________________________________________
+;|       LATE Main Battle Tanks and SPGs          |
+;|________________________________________________|
+
+
+;LIGHT
+
+{"m5a1_stuart"
+	("vehicle2" period(late) cd(180) ci(60) t(light) side(usa) crew1(tankman_m3:3) crew2(tank_com_m3:1) g(light2) b(inf1) cw(4) cp(12)
+	cost(295)) ;// +25 for crew
+}
+{"m24_chaffee"
+	("vehicle2" period(late) cd(360) ci(60) t(light) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(light3) b(inf1) cw(4) cp(16)
+	cost(370)) ;// +30 for crew
+}
+
+;// Doctrine Units
+
+
+;MEDIUM
+;{"m4_75_late"
+;	("vehicle2" period(late) cd(420) ci(60) t(medium) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(medium1) b(inf2) cw(6) cp(20)
+;	cost(430)) ;// +30 for crew
+;}
+{"m4a1_75_late"
+	("vehicle2" period(late) cd(420) ci(60) t(medium) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(medium2) b(inf2) cw(6) cp(20)
+	cost(430)) ;// +30 for crew
+}
+{"t1e3_m4a1_75"
+	("vehicle2" period(late) cd(420) ci(60) t(medium) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(medium2) b(inf2) cw(6) cp(20)
+	cost(470)) ;// +30 for crew
+}
+{"m4a3_75_late"
+	("vehicle2" period(late) cd(420) ci(60) t(medium) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(medium3) b(inf2) cw(6) cp(20)
+	cost(450)) ;// +30 for crew
+}
+{"m4a3_75w_early"
+	("vehicle2" period(late) cd(480) ci(60) t(medium) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(medium4) b(inf2) cw(6) cp(20)
+	cost(480)) ;// +30 for crew
+}
+{"m4a1_76w_mid"
+	("vehicle2" period(late) cd(660) ci(60) t(medium) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(medium9) b(inf2) cw(6) cp(24)
+	cost(630)) ;// +30 for crew
+}
+{"m4a3_76w"
+	("vehicle2" period(late) cd(720) ci(60) t(medium) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(medium10) b(inf2) cw(6) cp(24)
+	cost(670)) ;// +30 for crew
+}
+{"m4a3_76w_hvss"
+	("vehicle2" period(late) cd(720) ci(60) t(medium) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(medium11) b(inf2) cw(6) cp(24)
+	cost(670)) ;// +30 for crew
+}
+{"m4a3e2_75"
+	("vehicle2" period(late) cd(900) ci(60) t(medium) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(medium12) b(inf2) cw(6) cp(26)
+	cost(850)) ;// +30 for crew
+}
+{"m4a3e2_76"
+	("vehicle2" period(late) cd(1200) ci(60) t(medium) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(medium16) b(inf2) cw(6) cp(30)
+	cost(1100)) ;// +30 for crew
+}
+
+;// Doctrine Units
+{"m4a3_75w_e4_5"
+	("vehicle2" period(late) cd(360) ci(60) t(medium) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(medium5) b(inf2) cw(6) cp(20)
+	cost(430)) ;// +30 for crew
+}
+{"m4a3_76w_field1"
+	("vehicle2" period(late) cd(360) ci(60) t(medium) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(medium13) b(inf2) cw(6) cp(24)
+	cost(950)) ;// +30 for crew
+}
+{"m4a3_76w_field2"
+	("vehicle2" period(late) cd(360) ci(60) t(medium) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(medium14) b(inf2) cw(6) cp(24)
+	cost(950)) ;// +30 for crew
+}
+{"m4a3_76w_field3"
+	("vehicle2" period(late) cd(360) ci(60) t(medium) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(medium15) b(inf2) cw(6) cp(24)
+	cost(950)) ;// +30 for crew
+}
+{"m4a3_calliope"
+	("vehicle2" period(late) cd(360) ci(60) t(medium) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(medium17) b(inf2) cw(6) cp(50)
+	cost(1250)) ;// +30 for crew
+}
+
+;HEAVY
+
+;// Doctrine Units
+{"m26_pershing"
+	("vehicle2" period(late) cd(1200) ci(60) t(heavy) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(heavy1) b(tanks) cw(8) cp(30)
+	cost(1200)) ;// +35 for crew
+}
+{"t26e4"
+	("vehicle2" period(late) cd(1200) ci(60) t(heavy) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(heavy2) b(tanks) cw(8) cp(34)
+	cost(1700)) ;// +35 for crew
+}
+
+
+;SPG
+
+{"m4_105"
+	("vehicle2" period(late) cd(660) ci(60) t(medium) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(medium6) b(empl) cw(6) cp(24)
+	cost(650)) ;// +30 for crew
+}
+{"m4a3_105"
+	("vehicle2" period(late) cd(720) ci(60) t(medium) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(medium7) b(empl) cw(6) cp(24)
+	cost(670)) ;// +30 for crew
+}
+
+;// Doctrine Units
+
+{"m36b1_gmc_t33"
+	("vehicle2" period(late) cd(0) ci(60) t(medium) side(usa) crew1(tankman_m1:4) crew2(tank_com_m1:1) g(spg5) b(empl) cw(6) cp(26)
+	cost(800)) ;// +30 for crew
+}
+{"m4a3_105_hvss"
+	("vehicle2" period(late) cd(360) ci(60) t(medium) side(usa) crew1(tankman_m3:4) crew2(tank_com_m3:1) g(medium8) b(empl) cw(6) cp(24)
+	cost(680)) ;// +30 for crew
+}
+
+
+;_________________________________________________
+;|       MID Main Battle Tanks and SPGs           |
+;|________________________________________________|
+
+
+;LIGHT
+{"m3_stuart_early"
+	("vehicle2" period(late) cd(240) ci(60) t(light) side(usa) crew1(tankman:3) crew2(tank_commander:1) g(light1) b(inf1) cw(4) cp(12)
+	cost(290)) ;// +25 for crew
+}
+{"m3_stuart_late"
+	("vehicle2" period(late) cd(300) ci(60) t(light) side(usa) crew1(tankman:3) crew2(tank_commander:1) g(light2) b(inf1) cw(4) cp(12)
+	cost(295)) ;// +25 for crew
+}
+
+;// Doctrine Units
+{"m3a1_stuart"
+	("vehicle2" period(late) cd(0) ci(60) t(light) side(usa) crew1(tankman:3) crew2(tank_commander:1) g(light3) b(inf1) cw(4) cp(12)
+	cost(295)) ;// +25 for crew
+}
+;MEDIUM
+{"m3_lee"
+	("vehicle3" period(late) cd(540) ci(60) t(medium) side(usa) crew1(tankman:5) crew2(tankman_smg:1) crew3(tank_commander:1) g(medium1) b(inf2) cw(6) cp(20)
+	cost(395)) ;// +30 for crew
+}
+{"m4_75_early"
+	("vehicle2" period(late) cd(660) ci(60) t(medium) side(usa) crew1(tankman:4) crew2(tank_commander:1) g(medium2) b(inf2) cw(6) cp(20)
+	cost(420)) ;// +30 for crew
+}
+{"m4a1_75_early"
+	("vehicle2" period(late) cd(660) ci(60) t(medium) side(usa) crew1(tankman:4) crew2(tank_commander:1) g(medium4) b(inf2) cw(6) cp(20)
+	cost(420)) ;// +30 for crew
+}
+{"m4a1_75_mid"
+	("vehicle2" period(late) cd(720) ci(60) t(medium) side(usa) crew1(tankman:4) crew2(tank_commander:1) g(medium5) b(inf2) cw(6) cp(20)
+	cost(430)) ;// +30 for crew
+}
+
+
+;// Doctrine Units
+{"m4_75_early_armor"
+	("vehicle2" period(late) cd(0) ci(60) t(medium) side(usa) crew1(tankman:4) crew2(tank_commander:1) g(medium3) b(inf2) cw(6) cp(20)
+	cost(430)) ;// +30 for crew
+}
+{"m4a1_75_mid_armor"
+	("vehicle2" period(late) cd(0) ci(60) t(medium) side(usa) crew1(tankman:4) crew2(tank_commander:1) g(medium6) b(inf2) cw(6) cp(20)
+	cost(540)) ;// +30 for crew
+}
+
+;SPG
+
+
+;// Doctrine Units
+
+
+
+
+

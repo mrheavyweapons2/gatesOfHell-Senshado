@@ -1,0 +1,483 @@
+;SDL
+
+;////////////////// INSTRUCTIONS //////////////////
+;Buttons go as follows, displayed in-game in this order:
+
+; inf1       - infantry squads
+; inf2       - infantry single units
+; empl       - Emplacements, AA, AT, Mortars, Howitzers
+; vehicles   - vehicles, armoured cars, supplies
+; tanks      - main battle tanks, TDs, SPGs
+; doctrine   - specific doctrine setups
+
+; TEMP: Note all levels have been brought down to 1 to remove unit locks.
+; Squads currently have an MP cost of 0 - their cost is currently calculated as the sum of their soldiers cost, see inf_ger.set
+; Check ../settings.set for syntax instructions!!
+; unit limits per game are not defined here but in gamemode presets
+
+;user defined set tags that should be featured on units:
+;all artillery heavyart cannon mediumcan heavycan light medium heavy infantry supply
+;these tags allow player to disable certain sets for custom setups like "no heavy artillery"
+;//////////////////////////////////////////////////
+
+
+;_________________________________________________
+;|            Doctrine                            |
+;|________________________________________________|
+
+
+;===================================
+;       ALL-ROUND DOCTRINE
+;===================================
+
+
+; ======Tier1======
+
+; // Ba20 command vehicle
+{"doctrine_ba20_late"
+	("squad_vehicle3_doctrine" side(rus) period(late) vehicle(ba20_command) crew1(tankman:1) crew2(recon_nco:1) crew3(recon_rifle:1))
+	("doctrine_t1" cool(120) d(late_rus_allround) cost(5))
+	{tags "limit4"}
+}
+
+
+;_________________________________________________
+;|       LATE Main Battle Tanks and SPGs          |
+;|________________________________________________|
+
+
+;LIGHT
+{"t70"
+	("vehicle2" period(late) cd(180) ci(60) t(light) side(rus) crew1(tankman:1) crew2(tank_commander:1) g(light2) b(inf1) cw(4) cp(12)
+	cost(270)) ;// +20 for crew
+}
+
+;// Doctrine Units
+{"t60"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:1) crew2(tank_commander:1) g(light1) b(inf1) cw(4) cp(12)
+	cost(290)) ;// +20 for crew
+}
+{"t70m"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:1) crew2(tank_commander:1) g(light3) b(inf1) cw(4) cp(12)
+	cost(290)) ;// +20 for crew
+}
+{"t50"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(light2) b(inf1) cw(4) cp(12)
+	cost(350)) ;// +20 for crew
+}
+{"m3_stuart_late_rus"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:3) crew2(tank_commander_m1928:1) g(light2) b(inf1) cw(4) cp(12)
+	cost(310)) ;// +30 for crew
+}
+{"m3a1_stuart_rus"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:3) crew2(tank_commander_m1928:1) g(light2) b(inf1) cw(4) cp(12)
+	cost(310)) ;// +30 for crew
+}
+{"valentine7"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light4) b(inf1) cw(4) cp(12)
+	cost(330)) ;// +25 for crew
+}
+{"valentine9"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light5) b(inf1) cw(4) cp(16)
+	cost(450)) ;// +25 for crew
+}
+{"bt7a"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light8) b(inf1) cw(4) cp(12)
+	cost(380))
+}
+{"t60_bm8_24"
+	("vehicle2" period(late) cd(0) ci(0) t(heavyart artillery vehicle) side(rus) crew1(tankman:1) crew2(tank_commander:1) g(light9) b(inf1) cw(4) cp(34)
+	cost(850)) ;// +20 for crew
+}
+
+
+;MEDIUM
+{"t3476_43"
+	("vehicle2" period(late) cd(420) ci(60) t(medium) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(medium1) b(inf2) cw(6) cp(20)
+	cost(460)) ;// +30 for crew
+}
+{"t3485_44"
+	("vehicle2" period(late) cd(720) ci(60) t(medium) side(rus) crew1(tankman:4) crew2(tank_commander:1) g(medium3) b(inf2) cw(6) cp(24)
+	cost(640)) ;// +35 for crew
+}
+
+;// Doctrine Units
+{"t3457_43"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(medium2) b(inf2) cw(6) cp(20)
+	cost(580)) ;// +30 for crew
+}
+{"m4a2_75_late_rus"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(rus) crew1(tankman:4) crew2(tank_commander_m1928:1) g(medium3) b(inf2) cw(6) cp(20)
+	cost(450)) ;// +35 for crew
+}
+
+{"m4a2_76w_early_rus"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(rus) crew1(tankman:4) crew2(tank_commander_m1928:1) g(medium3) b(inf2) cw(6) cp(24)
+	cost(620)) ;// +35 for crew
+}
+{"m4a2_76w_late_rus"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(rus) crew1(tankman:4) crew2(tank_commander_m1928:1) g(medium3) b(inf2) cw(6) cp(24)
+	cost(630)) ;// +35 for crew
+}
+{"t3485_44b"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(rus) crew1(tankman:4) crew2(tank_commander:1) g(medium3) b(inf2) cw(6) cp(24)
+	cost(650)) ;// +35 for crew
+}
+
+;HEAVY
+
+
+{"kv1s"
+	("vehicle2" period(late) cd(480) ci(60) t(heavy) side(rus) crew1(tankman:4) crew2(tank_commander:1) g(heavy1) b(tanks) cw(8) cp(26)
+	cost(570)) ;// +35 for crew
+}
+{"kv1_42"
+	("vehicle2" period(late) cd(600) ci(60) t(heavy) side(rus) crew1(tankman:4) crew2(tank_commander:1) g(heavy2) b(tanks) cw(8) cp(26)
+	cost(605)) ;// +35 for crew
+}
+{"is1_43"
+	("vehicle2" period(late) cd(900) ci(60) t(heavy) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(heavy3) b(tanks) cw(8) cp(26)
+	cost(740)) ;// +30 for crew
+}
+{"is2_43"
+	("vehicle2" period(late) cd(1380) ci(60) t(heavy) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(heavy4) b(tanks) cw(8) cp(30)
+	cost(1350)) ;// +30 for crew
+}
+
+;// Doctrine Units
+{"churchill3"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(rus) crew1(tankman:4) crew2(tank_commander:1) g(heavy0) b(tanks) cw(8) cp(26)
+	cost(570)) ;// +35 for crew
+}
+{"kv85"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(heavy2) b(tanks) cw(8) cp(26)
+	cost(750)) ;// +30 for crew
+}
+{"is2_44"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(heavy5) b(tanks) cw(8) cp(30)
+	cost(1400)) ;// +30 for crew
+}
+{"is2_45"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(heavy5) b(tanks) cw(8) cp(30)
+	cost(1410)) ;// +30 for crew
+}
+
+;SPG
+
+{"su85"
+	("vehicle2" period(late) cd(660) ci(60) t(medium) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(spg2) b(empl) cw(6) cp(24)
+	cost(520)) ;// +30 for crew
+}
+{"su122"
+	("vehicle2" period(late) cd(720) ci(180) t(medium) side(rus) crew1(tankman:4) crew2(tank_commander:1) g(spg4) b(empl) cw(6) cp(24)
+	cost(625)) ;// +35 for crew
+}
+{"su152_late"
+	("vehicle2" period(late) cd(1140) ci(180) t(heavy) side(rus) crew1(tankman:4) crew2(tank_commander:1) g(spg6) b(empl) cw(8) cp(30)
+	cost(1000)) ;// +35 for crew
+}
+
+;// Doctrine Units
+{"su85m"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(spg2) b(empl) cw(6) cp(24)
+	cost(720)) ;// +30 for crew
+}
+{"su100"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(spg3) b(empl) cw(6) cp(30)
+	cost(1250)) ;// +30 for crew
+}
+{"isu122s"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(rus) crew1(tankman:4) crew2(tank_commander:1) g(spg5) b(empl) cw(8) cp(30)
+	cost(1250)) ;// +35 for crew
+}
+{"isu152"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(rus) crew1(tankman:4) crew2(tank_commander:1) g(spg7) b(empl) cw(8) cp(30)
+	cost(1150)) ;// +35 for crew
+}
+
+;_________________________________________________
+;|        MID Main Battle Tanks and SPGs          |
+;|________________________________________________|
+
+
+;LIGHT
+{"t26_31"
+	("vehicle2" period(late) cd(60) ci(60) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light0) b(inf1) cw(4) cp(8)
+	cost(105))
+}
+{"t40"
+	("vehicle2" period(late) cd(90) ci(60) t(light) side(rus) crew1(tankman:1) crew2(tank_commander:1) g(light2) b(inf1) cw(4) cp(12)
+	cost(165))
+}
+{"t26_39"
+	("vehicle2" period(late) cd(90) ci(60) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light1) b(inf1) cw(4) cp(12)
+	cost(180))
+}
+{"bt7"
+	("vehicle2" period(late) cd(240) ci(60) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light7) b(inf1) cw(4) cp(12)
+	cost(260))
+}
+
+;// Doctrine Units
+{"t30"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:1) crew2(tank_commander:1) g(light4) b(inf1) cw(4) cp(12)
+	cost(280))
+}
+{"t26_33"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light1) b(inf1) cw(4) cp(12)
+	cost(180))
+}
+{"t60"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:1) crew2(tank_commander:1) g(light4) b(inf1) cw(4) cp(12)
+	cost(290))
+}
+{"t70"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:1) crew2(tank_commander:1) g(light3) b(inf1) cw(4) cp(12)
+	cost(270))
+}
+{"t50"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(light3) b(inf1) cw(4) cp(12)
+	cost(350))
+}
+{"m3_stuart_late_rus"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:3) crew2(tank_commander_m1928:1) g(light3) b(inf1) cw(4) cp(12)
+	cost(310))
+}
+{"valentine2"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light3) b(inf1) cw(4) cp(12)
+	cost(370))
+}
+{"bt2_da2"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:1) crew2(tank_commander:1) g(light5) b(inf1) cw(4) cp(12)
+	cost(160))
+}
+{"bt2"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light5) b(inf1) cw(4) cp(12)
+	cost(250))
+}
+{"bt5"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light6) b(inf1) cw(4) cp(12)
+	cost(260))
+}
+{"bt7a"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light8) b(inf1) cw(4) cp(12)
+	cost(380))
+}
+{"su26"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light8) b(inf1) cw(4) cp(12)
+	cost(380))
+}
+{"t60_bm8_24"
+	("vehicle2" period(late) cd(0) ci(0) t(heavyart artillery vehicle) side(rus) crew1(tankman:1) crew2(tank_commander:1) g(light9) b(inf1) cw(4) cp(34)
+	cost(850))
+}
+
+;MEDIUM
+{"t28"
+	("vehicle2" period(late) cd(240) ci(60) t(medium) side(rus) crew1(tankman:5) crew2(tank_commander:1) g(medium1) b(inf2) cw(6) cp(15)
+	cost(340))
+}
+{"t28_38"
+	("vehicle2" period(late) cd(360) ci(60) t(medium) side(rus) crew1(tankman:5) crew2(tank_commander:1) g(medium1) b(inf2) cw(6) cp(15)
+	cost(360))
+}
+{"t28e"
+	("vehicle2" period(late) cd(420) ci(60) t(medium) side(rus) crew1(tankman:5) crew2(tank_commander:1) g(medium2) b(inf2) cw(6) cp(15)
+	cost(400))
+}
+{"t3476_40"
+	("vehicle2" period(late) cd(600) ci(60) t(medium) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(medium3) b(inf2) cw(6) cp(22)
+	cost(400))
+}
+{"t3476_41"
+	("vehicle2" period(late) cd(660) ci(60) t(medium) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(medium4) b(inf2) cw(6) cp(22)
+	cost(430))
+}
+{"t3476_42"
+	("vehicle2" period(late) cd(720) ci(60) t(medium) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(medium5) b(inf2) cw(6) cp(22)
+	cost(460))
+}
+
+;// Doctrine Units
+{"m3_lee_rus"
+	("vehicle2" period(late) cd(480) ci(60) t(medium) side(rus) crew1(tankman:6) crew2(tank_commander_m1928:1) g(medium9) b(inf2) cw(6) cp(22)
+	cost(395))
+}
+{"m4a2_75_early_rus"
+	("vehicle2" period(late) cd(480) ci(60) t(medium) side(rus) crew1(tankman:4) crew2(tank_commander_m1928:1) g(medium10) b(inf2) cw(6) cp(22)
+	cost(430))
+}
+{"t3476_41e"
+	("vehicle2" period(late) cd(480) ci(60) t(medium) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(medium6) b(inf2) cw(6) cp(22)
+	cost(460))
+}
+
+{"t3457_41"
+	("vehicle2" period(late) cd(480) ci(60) t(medium) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(medium8) b(inf2) cw(6) cp(22)
+	cost(550))
+}
+
+;HEAVY
+{"t35"
+	("vehicle2" period(late) cd(300) ci(60) t(heavy) side(rus) crew1(tankman:9) crew2(tank_commander:1) g(heavy1) b(tanks) cw(8) cp(20)
+	cost(360))
+}
+{"t35_late"
+	("vehicle2" period(late) cd(420) ci(60) t(heavy) side(rus) crew1(tankman:9) crew2(tank_commander:1) g(heavy2) b(tanks) cw(8) cp(20)
+	cost(420))
+}
+{"kv1_40"
+	("vehicle2" period(late) cd(900) ci(60) t(heavy) side(rus) crew1(tankman:4) crew2(tank_commander:1) g(heavy3) b(tanks) cw(8) cp(26)
+	cost(595))
+}
+
+;// Doctrine Units
+{"churchill3"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(rus) crew1(tankman:4) crew2(tank_commander:1) g(heavy0) b(tanks) cw(8) cp(26)
+	cost(570))
+}
+{"kv1_41"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(rus) crew1(tankman:4) crew2(tank_commander:1) g(heavy1) b(tanks) cw(8) cp(26)
+	cost(600))
+}
+{"kv1s"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(rus) crew1(tankman:4) crew2(tank_commander:1) g(heavy2) b(tanks) cw(8) cp(26)
+	cost(570))
+}
+{"kv1_42"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(rus) crew1(tankman:4) crew2(tank_commander:1) g(heavy2) b(tanks) cw(8) cp(26)
+	cost(605))
+}
+{"kv2_40"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(rus) crew1(tankman:5) crew2(tank_commander:1) g(heavy2) b(tanks) cw(8) cp(30)
+	cost(950))
+}
+{"su100y"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(rus) crew1(tankman:5) crew2(tank_commander:1) g(heavy2) b(tanks) cw(8) cp(34)
+	cost(1400))
+}
+
+;SPG
+{"su76"
+	("vehicle2" period(late) cd(600) ci(60) t(light) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(spg1) b(empl) cw(4) cp(16)
+	cost(390))
+}
+
+;// Doctrine Units
+;{"su57"
+;	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(spg2) b(empl) cw(4) cp(16)
+;	cost(440))
+;}
+
+{"su122"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(rus) crew1(tankman:4) crew2(tank_commander:1) g(spg4) b(empl) cw(6) cp(24)
+	cost(625))
+}
+{"su152"
+	("vehicle2" period(late) cd(720) ci(180) t(heavy) side(rus) crew1(tankman:4) crew2(tank_commander:1) g(spg6) b(empl) cw(8) cp(30)
+	cost(1000))
+}
+
+;_________________________________________________
+;|       EARLY Main Battle Tanks and SPGs         |
+;|________________________________________________|
+
+
+;LIGHT
+{"t26_31"
+	("vehicle2" period(late) cd(60) ci(60) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light1) b(inf1) cw(4) cp(8)
+	cost(105))
+}
+{"t40"
+	("vehicle2" period(late) cd(90) ci(60) t(light) side(rus) crew1(tankman:1) crew2(tank_commander:1) g(light3) b(inf1) cw(4) cp(12)
+	cost(165))
+}
+{"t26_33"
+	("vehicle2" period(late) cd(90) ci(60) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light5) b(inf1) cw(4) cp(12)
+	cost(180))
+}
+{"bt2_da2"
+	("vehicle2" period(late) cd(240) ci(60) t(light) side(rus) crew1(tankman:1) crew2(tank_commander:1) g(light8) b(inf1) cw(4) cp(12)
+	cost(160))
+}
+{"bt2"
+	("vehicle2" period(late) cd(240) ci(60) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light9) b(inf1) cw(4) cp(12)
+	cost(220))
+}
+{"bt7"
+	("vehicle2" period(late) cd(300) ci(60) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light11) b(inf1) cw(4) cp(12)
+	cost(270))
+}
+
+;// Doctrine Units
+{"t30"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:1) crew2(tank_commander:1) g(light2) b(inf1) cw(4) cp(12)
+	cost(280))
+}
+{"t26_38"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light6) b(inf1) cw(4) cp(12)
+	cost(180))
+}
+{"t26_39"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light7) b(inf1) cw(4) cp(12)
+	cost(180))
+}
+{"bt5"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light10) b(inf1) cw(4) cp(12)
+	cost(260))
+}
+{"bt7a"
+	("vehicle2" period(late) cd(0) ci(0) t(light) side(rus) crew1(tankman:2) crew2(tank_commander:1) g(light12) b(inf1) cw(4) cp(12)
+	cost(320))
+}
+
+;MEDIUM
+{"t28"
+	("vehicle2" period(late) cd(300) ci(60) t(medium) side(rus) crew1(tankman:5) crew2(tank_commander:1) g(medium1) b(inf2) cw(6) cp(15)
+	cost(340))
+}
+
+;// Doctrine Units
+{"t28_38"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(rus) crew1(tankman:5) crew2(tank_commander:1) g(medium1) b(inf2) cw(6) cp(15)
+	cost(360))
+}
+{"t28e"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(rus) crew1(tankman:5) crew2(tank_commander:1) g(medium2) b(inf2) cw(6) cp(15)
+	cost(400))
+}
+{"t3476_40"
+	("vehicle2" period(late) cd(0) ci(0) t(medium) side(rus) crew1(tankman:3) crew2(tank_commander:1) g(medium3) b(inf2) cw(6) cp(21)
+	cost(400))
+}
+
+;HEAVY
+{"t35"
+	("vehicle2" period(late) cd(360) ci(60) t(heavy) side(rus) crew1(tankman:9) crew2(tank_commander:1) g(heavy1) b(tanks) cw(8) cp(20)
+	cost(360))
+}
+
+;// Doctrine Units
+{"t35_late"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(rus) crew1(tankman:9) crew2(tank_commander:1) g(heavy2) b(tanks) cw(8) cp(20)
+	cost(420))
+}
+{"smk"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(rus) crew1(tankman:6) crew2(tank_commander:1) g(heavy3) b(tanks) cw(8) cp(20)
+	cost(550))
+}
+{"kv1_39"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(rus) crew1(tankman:4) crew2(tank_commander:1) g(heavy4) b(tanks) cw(8) cp(26)
+	cost(540))
+}
+{"kv1_40"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(rus) crew1(tankman:4) crew2(tank_commander:1) g(heavy5) b(tanks) cw(8) cp(26)
+	cost(595))
+}
+{"kv2_40"
+	("vehicle2" period(late) cd(0) ci(0) t(heavy) side(rus) crew1(tankman:5) crew2(tank_commander:1) g(heavy6) b(tanks) cw(8) cp(30)
+	cost(950))
+}
+
+;SPG
+
